@@ -1,0 +1,42 @@
+/home2/bhavyaram.v/DualGATs/.venv_hpc/lib/python3.10/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 NVIDIA GeForce GTX 1080 Ti which is of compute capability (CC) 6.1.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 7.5 which supports hardware CC >=7.5,<8.0
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 8.6 which supports hardware CC >=8.6,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 12.0 which supports hardware CC >=12.0,<13.0
+Your installed torch==2.14.1+cu130 does not include kernels for this GPU. Reinstall the same version against a CUDA build that does, e.g.:
+  For CUDA 12.6 use pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+  _warn_unsupported_code(d, device_cc, code_ccs)
+/home2/bhavyaram.v/DualGATs/.venv_hpc/lib/python3.10/site-packages/torch/cuda/__init__.py:602: UserWarning: 
+NVIDIA GeForce GTX 1080 Ti with CUDA capability sm_61 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.
+If you want to use the NVIDIA GeForce GTX 1080 Ti GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  queued_call()
+Traceback (most recent call last):
+  File "/home2/bhavyaram.v/DualGATs/T-Dualgats/E0/run.py", line 17, in <module>
+    main(ROW, __file__)
+  File "/home2/bhavyaram.v/DualGATs/T-Dualgats/Common/train.py", line 159, in main
+    r = run_one(ds, fold, seed, args, ckpt)
+  File "/home2/bhavyaram.v/DualGATs/T-Dualgats/Common/train.py", line 112, in run_one
+    trm, _ = run_epoch(model, tr, device, args, opt)
+  File "/home2/bhavyaram.v/DualGATs/T-Dualgats/Common/train.py", line 69, in run_epoch
+    logits, diff = model(feats, sem, stru)
+  File "/home2/bhavyaram.v/DualGATs/.venv_hpc/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home2/bhavyaram.v/DualGATs/.venv_hpc/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home2/bhavyaram.v/DualGATs/T-Dualgats/Common/model.py", line 78, in forward
+    H0 = F.relu(self.fc1(utterance_features))
+  File "/home2/bhavyaram.v/DualGATs/.venv_hpc/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home2/bhavyaram.v/DualGATs/.venv_hpc/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home2/bhavyaram.v/DualGATs/.venv_hpc/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: CUDA error: CUBLAS_STATUS_ARCH_MISMATCH when calling `cublasCreate(handle)`
+E0 IEMOCAP fold 0 seed 100 | best epoch 31 | valid wF1 60.67 | TEST wF1 64.56 | 43 epochs 127s | ic 0.0000
+E0 IEMOCAP fold 0 seed 101 | best epoch 19 | valid wF1 60.60 | TEST wF1 64.65 | 31 epochs 88s | ic 0.0000
+E0 IEMOCAP fold 0 seed 102 | best epoch 31 | valid wF1 64.64 | TEST wF1 64.10 | 43 epochs 122s | ic 0.0000

@@ -1,0 +1,6 @@
+E0 MELD fold 0 seed 100 | best epoch 5 | valid wF1 64.28 | TEST wF1 64.52 | 17 epochs 124s | ic 0.0000
+E0 MELD fold 0 seed 101 | best epoch 15 | valid wF1 64.79 | TEST wF1 64.77 | 27 epochs 188s | ic 0.0000
+E0 MELD fold 0 seed 102 | best epoch 8 | valid wF1 64.11 | TEST wF1 65.37 | 20 epochs 141s | ic 0.0000
+skip (done): E0_MELD_fold0_seed100.json
+skip (done): E0_MELD_fold0_seed101.json
+skip (done): E0_MELD_fold0_seed102.json

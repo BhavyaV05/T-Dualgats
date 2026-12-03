@@ -1,0 +1,25 @@
+E0 MUSTARD fold 0 seed 100 | best epoch 16 | valid wF1 74.41 | TEST wF1 65.42 sarc-F1 69.68 | 28 epochs 33s | ic 0.0000
+E0 MUSTARD fold 1 seed 100 | best epoch 40 | valid wF1 72.41 | TEST wF1 67.18 sarc-F1 69.80 | 52 epochs 59s | ic 0.0000
+E0 MUSTARD fold 2 seed 100 | best epoch 27 | valid wF1 68.83 | TEST wF1 70.39 sarc-F1 66.10 | 39 epochs 39s | ic 0.0000
+E0 MUSTARD fold 3 seed 100 | best epoch 28 | valid wF1 71.74 | TEST wF1 59.00 sarc-F1 63.16 | 40 epochs 39s | ic 0.0000
+E0 MUSTARD fold 4 seed 100 | best epoch 7 | valid wF1 68.56 | TEST wF1 67.12 sarc-F1 61.40 | 19 epochs 19s | ic 0.0000
+E0 MUSTARD fold 0 seed 101 | best epoch 21 | valid wF1 71.67 | TEST wF1 66.09 sarc-F1 70.51 | 33 epochs 32s | ic 0.0000
+E0 MUSTARD fold 1 seed 101 | best epoch 19 | valid wF1 71.62 | TEST wF1 68.83 sarc-F1 68.15 | 31 epochs 33s | ic 0.0000
+E0 MUSTARD fold 2 seed 101 | best epoch 14 | valid wF1 69.51 | TEST wF1 70.62 sarc-F1 67.21 | 26 epochs 28s | ic 0.0000
+E0 MUSTARD fold 3 seed 101 | best epoch 22 | valid wF1 72.46 | TEST wF1 63.74 sarc-F1 64.79 | 34 epochs 37s | ic 0.0000
+E0 MUSTARD fold 4 seed 101 | best epoch 25 | valid wF1 71.70 | TEST wF1 63.48 sarc-F1 57.39 | 37 epochs 38s | ic 0.0000
+skip (done): E0_MUSTARD_fold0_seed100.json
+skip (done): E0_MUSTARD_fold1_seed100.json
+skip (done): E0_MUSTARD_fold2_seed100.json
+skip (done): E0_MUSTARD_fold3_seed100.json
+skip (done): E0_MUSTARD_fold4_seed100.json
+skip (done): E0_MUSTARD_fold0_seed101.json
+skip (done): E0_MUSTARD_fold1_seed101.json
+skip (done): E0_MUSTARD_fold2_seed101.json
+skip (done): E0_MUSTARD_fold3_seed101.json
+skip (done): E0_MUSTARD_fold4_seed101.json
+E0 MUSTARD fold 0 seed 102 | best epoch 22 | valid wF1 75.72 | TEST wF1 64.13 sarc-F1 70.37 | 34 epochs 36s | ic 0.0000
+E0 MUSTARD fold 1 seed 102 | best epoch 1 | valid wF1 69.15 | TEST wF1 61.14 sarc-F1 56.91 | 13 epochs 20s | ic 0.0000
+E0 MUSTARD fold 2 seed 102 | best epoch 14 | valid wF1 69.93 | TEST wF1 67.95 sarc-F1 62.61 | 26 epochs 28s | ic 0.0000
+E0 MUSTARD fold 3 seed 102 | best epoch 21 | valid wF1 71.73 | TEST wF1 61.25 sarc-F1 64.90 | 33 epochs 35s | ic 0.0000
+E0 MUSTARD fold 4 seed 102 | best epoch 16 | valid wF1 73.12 | TEST wF1 67.56 sarc-F1 63.33 | 28 epochs 30s | ic 0.0000
